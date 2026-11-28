@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="avastGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A00"/>
+      <stop offset="100%" stop-color="#E54E00"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#avastGrad)"/>
+  <path d="M32,16 C23,16 17,21 17,30 C17,39 23,46 32,46 C36.5,46 40,44 42.5,41 L42.5,45 L48,45 L48,30 C48,21 42,16 32,16 Z M32.5,40.5 C26.5,40.5 23.5,36 23.5,30 C23.5,24 26.5,21.5 32.5,21.5 C38.5,21.5 41.5,24 41.5,30 C41.5,36 38.5,40.5 32.5,40.5 Z" fill="#FFFFFF"/>
+  <circle cx="32.5" cy="30" r="4.5" fill="#FF6A00"/>
+</svg>

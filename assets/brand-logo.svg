@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <defs>
+    <linearGradient id="brandAvastGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A00"/>
+      <stop offset="100%" stop-color="#E54E00"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(10, 14)">
+    <circle cx="26" cy="26" r="26" fill="url(#brandAvastGrad)"/>
+    <path d="M26,12 C18.5,12 14,16.5 14,24 C14,31.5 18.5,37 26,37 C29.5,37 32.5,35.5 34.5,33 L34.5,36.5 L39,36.5 L39,24 C39,16.5 34.5,12 26,12 Z M26.5,32.5 C21.5,32.5 19,29 19,24 C19,19 21.5,16.5 26.5,16.5 C31.5,16.5 34,19 34,24 C34,29 31.5,32.5 26.5,32.5 Z" fill="#FFFFFF"/>
+    <circle cx="26.5" cy="24" r="3.5" fill="#FF6A00"/>
+  </g>
+  <text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="800" fill="#FF6A00">avast</text>
+</svg>
